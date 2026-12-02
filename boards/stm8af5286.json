@@ -1,0 +1,30 @@
+{
+  "build": {
+    "extra_flags": "-DSTM8AF52Ax",
+    "f_cpu": "16000000L",
+    "cpu": "stm8",
+    "mcu": "stm8s208c8"
+  },
+  "debug": {
+    "svd_path": "STM8S208RB.svd",
+    "openocd_target": "stm8s",
+    "default_tools": [
+      "stlink"
+    ]
+  },
+  "frameworks": [
+    "spl"
+  ],
+  "upload": {
+    "maximum_ram_size": 6144,
+    "maximum_size": 65536,
+    "protocol": "stlinkv2",
+    "protocols": [
+      "stlinkv2"
+    ],
+    "stm8flash_target": "stm8af5286"
+  },
+  "name": "STM8AF5286",
+  "url": "https://www.st.com/en/microcontrollers-microprocessors/stm8af5286.html",
+  "vendor": "STMicroelectronics"
+}
